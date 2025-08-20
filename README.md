@@ -44,4 +44,20 @@ This project applies **unsupervised learning techniques** to segment customers b
 ### Clustering Model  
 - **KMeans clustering** for customer segmentation  
 - Cluster evaluation using **Silhouette Score** and **Silhouette Samples**  
-- Final segmentation resulted in **3 clusters**:  
+
+
+### Visualization  
+- Cluster distribution plots using Matplotlib & Seaborn  
+- PCA scatter plots for cluster visualization  
+- Silhouette plots for cluster quality analysis  
+
+---
+
+## 🧠 Concepts Used  
+- Unsupervised learning with **KMeans**  
+- **PCA** for dimensionality reduction and visualization  
+- Data preprocessing & encoding for mixed categorical/numerical datasets  
+- Cluster evaluation using **Silhouette Score**  
+- Customer segmentation for business insights  
+
+---
